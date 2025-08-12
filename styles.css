@@ -1,0 +1,28 @@
+
+:root {
+    --primary: #0A0A2A;
+    --accent: #FFD700;
+    --danger: #E50914;
+    --light: #FFFFFF;
+    --dark: #060618;
+    --gray: #8A8AA3;
+    --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: var(--primary);
+    color: var(--light);
+    overflow-x: hidden;
+    line-height: 1.7;
+    perspective: 1000px;
+}
+
+/* ... rest of the CSS from the provided content ... */
+
